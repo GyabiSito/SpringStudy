@@ -184,6 +184,35 @@ DELETE /users/{id}/todos/{todoId}
 
 ---
 
+
+## 🖐️ Lombok para evitar boilerplate
+
+[Lombok](https://projectlombok.org/) es una librería Java que elimina código repetitivo como getters, setters, constructores y más.
+
+### 🔍 Anotaciones típicas
+
+* `@Getter` / `@Setter`: genera getters y setters automáticamente.
+* `@AllArgsConstructor`, `@NoArgsConstructor`, `@RequiredArgsConstructor`
+* `@Builder`: permite usar el patrón builder sin escribirlo a mano.
+* `@Data`: incluye getters, setters, `equals()`, `hashCode()`, `toString()` y constructores.
+
+### 📚 Ejemplo simple
+
+```java
+@Data
+@Entity
+public class User {
+  @Id
+  @GeneratedValue
+  private Long id;
+  private String name;
+  private String email;
+}
+```
+
+Con eso, no necesitás escribir absolutamente ningún getter, setter ni constructor. Ideal para modelos, DTOs y entidades.
+
+---
 ## 💬 Cierre y Reflexión
 
 Spring Framework te enseña a manejar la complejidad. Spring Boot te ayuda a esconderla. Con esta combinación podés pasar de pelearte con configuraciones a entregar productos reales, mantenibles y escalables.
