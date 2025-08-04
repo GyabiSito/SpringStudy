@@ -176,14 +176,6 @@ DELETE /users/{id}/todos/{todoId}
 
 ---
 
-## 📚 Recursos y Referencias
-
-* [Spring Initializr](https://start.spring.io)
-* [Documentación Oficial Spring](https://spring.io/projects/spring-boot)
-* Curso recomendado: in28minutes - Udemy
-
----
-
 
 ## 🖐️ Lombok para evitar boilerplate
 
@@ -213,6 +205,16 @@ public class User {
 Con eso, no necesitás escribir absolutamente ningún getter, setter ni constructor. Ideal para modelos, DTOs y entidades.
 
 ---
+
+
+## 📚 Recursos y Referencias
+
+* [Spring Initializr](https://start.spring.io)
+* [Documentación Oficial Spring](https://spring.io/projects/spring-boot)
+* Curso recomendado: in28minutes - Udemy
+
+---
+
 ## 💬 Cierre y Reflexión
 
 Spring Framework te enseña a manejar la complejidad. Spring Boot te ayuda a esconderla. Con esta combinación podés pasar de pelearte con configuraciones a entregar productos reales, mantenibles y escalables.
